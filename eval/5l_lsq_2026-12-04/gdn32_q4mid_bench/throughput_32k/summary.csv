@@ -1,0 +1,2 @@
+group,n,errors,acceptance,tokens_per_round,decode_tps,prefill_tps,prompt_tokens_avg,completion_tokens_avg,wall_s_avg
+throughput_32k,6,0,0.3413,3.012,99.48,1438.0,33993.0,128.0,24.96

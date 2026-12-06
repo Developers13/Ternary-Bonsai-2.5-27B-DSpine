@@ -1,0 +1,4 @@
+domain,n,errors,acceptance,tokens_per_round,decode_tps,prefill_tps,prompt_tokens_avg,completion_tokens_avg,wall_s_avg
+throughput_16k,6,0,0.397,3.146,111.04,1518.4,17148.0,1024.0,20.9
+throughput_32k,6,0,0.4133,2.517,89.06,1440.5,33425.0,1024.0,34.91
+throughput_8k,6,0,0.3621,2.686,100.34,1551.9,8511.0,1024.0,16.22

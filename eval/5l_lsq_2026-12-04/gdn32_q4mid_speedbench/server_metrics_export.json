@@ -1,0 +1,2482 @@
+{
+  "schema_version": "1.1",
+  "aiperf_version": "0.14.0",
+  "benchmark_id": "6c4418c29a83",
+  "summary": {
+    "endpoints_configured": [
+      "http://127.0.0.1:5802/metrics"
+    ],
+    "endpoints_successful": [
+      "http://127.0.0.1:5802/metrics"
+    ],
+    "start_time": "2026-12-04T12:40:33.593915",
+    "end_time": "2026-12-04T12:48:46.616562",
+    "endpoint_info": {
+      "http://127.0.0.1:5802/metrics": {
+        "total_fetches": 1524,
+        "first_fetch_ns": 1796359221456856258,
+        "last_fetch_ns": 1796359728619811241,
+        "avg_fetch_latency_ms": 0.5862195111548556,
+        "unique_updates": 1524,
+        "first_update_ns": 1796359221456856258,
+        "last_update_ns": 1796359728619811241,
+        "duration_seconds": 507.162954983,
+        "avg_update_interval_ms": 333.0025968371635,
+        "median_update_interval_ms": 333.391223
+      }
+    },
+    "phase_time_ranges": {
+      "profiling": {
+        "start_ns": 1796359233593915204,
+        "end_ns": 1796359726616561955
+      },
+      "warmup": {
+        "start_ns": 1796359222981553381,
+        "end_ns": 1796359233589978306
+      }
+    }
+  },
+  "metrics_phase": "profiling",
+  "metrics": {
+    "llamacpp:kv_cache_tokens": {
+      "type": "gauge",
+      "description": "Tokens held in the device KV cache.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 2000.731182795699,
+            "min": 384.0,
+            "max": 3456.0,
+            "std": 677.5589579823371,
+            "p1": 1152.0,
+            "p5": 1152.0,
+            "p10": 1152.0,
+            "p25": 1280.0,
+            "p50": 2176.0,
+            "p75": 2560.0,
+            "p90": 2816.0,
+            "p95": 3264.0,
+            "p99": 3392.0
+          }
+        }
+      ]
+    },
+    "llamacpp:kv_cache_usage_ratio": {
+      "type": "gauge",
+      "description": "Occupied share of the device KV cache; 1 means full.",
+      "unit": "ratio",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.017242925941082624,
+            "min": 0.003309431880860452,
+            "max": 0.02978488692774407,
+            "std": 0.005839414626847224,
+            "p1": 0.009928295642581356,
+            "p5": 0.009928295642581356,
+            "p10": 0.009928295642581356,
+            "p25": 0.011031439602868174,
+            "p50": 0.018753447324875896,
+            "p75": 0.02206287920573635,
+            "p90": 0.024269167126309985,
+            "p95": 0.028130170987313845,
+            "p99": 0.02923331494760066
+          }
+        }
+      ]
+    },
+    "llamacpp:n_busy_slots_per_decode": {
+      "type": "gauge",
+      "description": "Average number of requests per decode round.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "llamacpp:n_decode": {
+      "type": "counter",
+      "description": "Decode rounds executed.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 16833.0,
+            "rate": 34.00401123342047
+          }
+        }
+      ]
+    },
+    "llamacpp:predicted_tokens_seconds": {
+      "type": "gauge",
+      "description": "Average generation throughput in tokens/s.",
+      "unit": "tokens/s",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 114.25156847548699,
+            "min": 103.80733514669309,
+            "max": 124.8748666170873,
+            "std": 4.290331129711398,
+            "p1": 104.3495511934848,
+            "p5": 106.2096973016383,
+            "p10": 108.31177205335082,
+            "p25": 112.19111324288802,
+            "p50": 114.05696503443892,
+            "p75": 117.03353371521874,
+            "p90": 120.4326242874518,
+            "p95": 121.12479723045875,
+            "p99": 123.62449497346374
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_seconds": {
+      "type": "counter",
+      "description": "Prefill execution time in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 17.235652116,
+            "rate": 0.03481740082978622
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens evaluated by prefill; reused prefix tokens are excluded.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 17064.0,
+            "rate": 34.470649776456185
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_tokens_seconds": {
+      "type": "gauge",
+      "description": "Average prefill throughput in tokens/s.",
+      "unit": "tokens/s",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 936.4138338257684,
+            "min": 629.5434172450954,
+            "max": 997.3865237790728,
+            "std": 51.545251538596425,
+            "p1": 773.1715805520386,
+            "p5": 852.3411006615684,
+            "p10": 862.9105435350102,
+            "p25": 899.5748057290418,
+            "p50": 962.1605635934338,
+            "p75": 971.3298761279709,
+            "p90": 977.3450385234343,
+            "p95": 988.1152657549841,
+            "p99": 994.6377528693256
+          }
+        }
+      ]
+    },
+    "llamacpp:requests_deferred": {
+      "type": "gauge",
+      "description": "Requests waiting for admission.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "llamacpp:requests_processing": {
+      "type": "gauge",
+      "description": "Requests holding an execution lane.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.9885752688172043,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.10630993367149519,
+            "p1": 0.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "llamacpp:tokens_predicted": {
+      "type": "counter",
+      "description": "Tokens committed by decode rounds.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 52954.0,
+            "rate": 106.9713307701864
+          }
+        }
+      ]
+    },
+    "llamacpp:tokens_predicted_seconds": {
+      "type": "counter",
+      "description": "Decode execution time in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 471.9413723210155,
+            "rate": 0.9533594561824799
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_dropped_tokens": {
+      "type": "counter",
+      "description": "Generated tokens that banned-word rewinds of completed requests dropped.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_rewind_seconds": {
+      "type": "counter",
+      "description": "Delay that banned-word rewinds added to completed requests, in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_rewinds": {
+      "type": "counter",
+      "description": "Banned-word rewinds of completed requests.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefill_computed_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens those requests had computed when they were cancelled.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefills": {
+      "type": "counter",
+      "description": "Requests cancelled while their prompt prefilled.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefills_salvaged": {
+      "type": "counter",
+      "description": "Cancelled prefills the context cache kept, so a retry resumes where they stopped.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_cache_exhausted_requests": {
+      "type": "counter",
+      "description": "Requests failed because the context cache had no placement for them.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_historical_fork_hits": {
+      "type": "counter",
+      "description": "Admissions that forked a historical checkpoint instead of the latest endpoint.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_occupancy": {
+      "type": "gauge",
+      "description": "Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_backend_kv_pages"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_main_kv_pages"
+          },
+          "stats": {
+            "avg": 31.261424731182796,
+            "min": 6.0,
+            "max": 54.0,
+            "std": 10.586858718474017,
+            "p1": 18.0,
+            "p5": 18.0,
+            "p10": 18.0,
+            "p25": 20.0,
+            "p50": 34.0,
+            "p75": 40.0,
+            "p90": 44.0,
+            "p95": 51.0,
+            "p99": 53.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_state_slots"
+          },
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "host_kv_bytes"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "host_state_slots"
+          },
+          "stats": {
+            "avg": 1.5625,
+            "min": 0.0,
+            "max": 2.0,
+            "std": 0.4989481201796438,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 2.0,
+            "p75": 2.0,
+            "p90": 2.0,
+            "p95": 2.0,
+            "p99": 2.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_pressure_events": {
+      "type": "counter",
+      "description": "What pressure planning did to inactive context-cache owners.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "checkpoint_dropped"
+          },
+          "stats": {
+            "total": 110.0,
+            "rate": 0.2222088300170054
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "private_owner_degraded"
+          },
+          "stats": {
+            "total": 36.0,
+            "rate": 0.07272288982374722
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "private_owner_evicted"
+          },
+          "stats": {
+            "total": 71.0,
+            "rate": 0.14342569937461258
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "shared_owner_degraded"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "shared_owner_evicted"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_pressure_searches": {
+      "type": "counter",
+      "description": "Pressure planning searches by how they ended.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "budget_exhausted"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "maximal_fallback"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "started"
+          },
+          "stats": {
+            "total": 80.0,
+            "rate": 0.16160642183054938
+          }
+        }
+      ]
+    },
+    "ninfer:context_selections": {
+      "type": "counter",
+      "description": "Admissions by the context-cache source they started from; root is a miss.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_endpoint"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_long_anchor"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_response_replay"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_turn_closure"
+          },
+          "stats": {
+            "total": 9.0,
+            "rate": 0.018180722455936806
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "root"
+          },
+          "stats": {
+            "total": 71.0,
+            "rate": 0.14342569937461258
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "shared_stable_prefix"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_transfer_bytes": {
+      "type": "counter",
+      "description": "Context-cache bytes moved between Device and Host, by object and direction.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "backend_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "main_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "state"
+          },
+          "stats": {
+            "total": 20683235328.0,
+            "rate": 41781795.66546612
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "backend_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "main_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "state"
+          },
+          "stats": {
+            "total": 2216060928.0,
+            "rate": 4476620.964157084
+          }
+        }
+      ]
+    },
+    "ninfer:context_transfer_seconds": {
+      "type": "counter",
+      "description": "Time admissions waited for context-cache transfers.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 3.401585254999999,
+            "rate": 0.006871475270151335
+          }
+        }
+      ]
+    },
+    "ninfer:draft_accepted_tokens": {
+      "type": "counter",
+      "description": "Speculative draft tokens accepted for completed requests.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 36167.0,
+            "rate": 73.0602432293185
+          }
+        }
+      ]
+    },
+    "ninfer:draft_tokens": {
+      "type": "counter",
+      "description": "Speculative draft tokens proposed for completed requests.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 92137.0,
+            "rate": 186.12413610251662
+          }
+        }
+      ]
+    },
+    "ninfer:engine_recoveries": {
+      "type": "counter",
+      "description": "Host-side worker failures the Engine survived instead of latching unavailable.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_clock_mhz": {
+      "type": "gauge",
+      "description": "Memory clock.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 10251.0,
+            "min": 10251.0,
+            "max": 10251.0,
+            "std": 0.0,
+            "p1": 10251.0,
+            "p5": 10251.0,
+            "p10": 10251.0,
+            "p25": 10251.0,
+            "p50": 10251.0,
+            "p75": 10251.0,
+            "p90": 10251.0,
+            "p95": 10251.0,
+            "p99": 10251.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_total_bytes": {
+      "type": "gauge",
+      "description": "Device memory the driver reports.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 12878610432.0,
+            "min": 12878610432.0,
+            "max": 12878610432.0,
+            "std": 0.0,
+            "p1": 12878610432.0,
+            "p5": 12878610432.0,
+            "p10": 12878610432.0,
+            "p25": 12878610432.0,
+            "p50": 12878610432.0,
+            "p75": 12878610432.0,
+            "p90": 12878610432.0,
+            "p95": 12878610432.0,
+            "p99": 12878610432.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_used_bytes": {
+      "type": "gauge",
+      "description": "Device memory in use by all processes.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 11154849439.655914,
+            "min": 11153637376.0,
+            "max": 11155734528.0,
+            "std": 1036100.794119448,
+            "p1": 11153637376.0,
+            "p5": 11153637376.0,
+            "p10": 11153637376.0,
+            "p25": 11153637376.0,
+            "p50": 11155734528.0,
+            "p75": 11155734528.0,
+            "p90": 11155734528.0,
+            "p95": 11155734528.0,
+            "p99": 11155734528.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_utilization_percent": {
+      "type": "gauge",
+      "description": "Share of the last sample period in which device memory was read or written, 0-100 (NVML).",
+      "unit": "percent",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 67.55846774193549,
+            "min": 0.0,
+            "max": 77.0,
+            "std": 10.659330515498425,
+            "p1": 13.0,
+            "p5": 64.35000000000001,
+            "p10": 66.0,
+            "p25": 66.0,
+            "p50": 67.0,
+            "p75": 75.0,
+            "p90": 75.0,
+            "p95": 76.0,
+            "p99": 76.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_power_limit_watts": {
+      "type": "gauge",
+      "description": "Enforced board power limit.",
+      "unit": "watt",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 145.0,
+            "min": 145.0,
+            "max": 145.0,
+            "std": 0.0,
+            "p1": 145.0,
+            "p5": 145.0,
+            "p10": 145.0,
+            "p25": 145.0,
+            "p50": 145.0,
+            "p75": 145.0,
+            "p90": 145.0,
+            "p95": 145.0,
+            "p99": 145.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_power_watts": {
+      "type": "gauge",
+      "description": "Board power draw.",
+      "unit": "watt",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 143.91669153225808,
+            "min": 34.114,
+            "max": 147.794,
+            "std": 7.612192916118719,
+            "p1": 139.01142000000002,
+            "p5": 142.0328,
+            "p10": 143.2075,
+            "p25": 144.519,
+            "p50": 144.762,
+            "p75": 145.01425,
+            "p90": 145.2049,
+            "p95": 145.3133,
+            "p99": 146.22503999999998
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_sm_clock_mhz": {
+      "type": "gauge",
+      "description": "SM clock.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 2411.0181451612902,
+            "min": 2340.0,
+            "max": 2775.0,
+            "std": 45.018732633005946,
+            "p1": 2355.0,
+            "p5": 2370.0,
+            "p10": 2370.0,
+            "p25": 2385.0,
+            "p50": 2400.0,
+            "p75": 2430.0,
+            "p90": 2445.0,
+            "p95": 2445.0,
+            "p99": 2610.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_temperature_celsius": {
+      "type": "gauge",
+      "description": "GPU die temperature.",
+      "unit": "celsius",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 57.41599462365591,
+            "min": 46.0,
+            "max": 63.0,
+            "std": 1.0671784089494603,
+            "p1": 54.0,
+            "p5": 57.0,
+            "p10": 57.0,
+            "p25": 57.0,
+            "p50": 57.0,
+            "p75": 58.0,
+            "p90": 58.0,
+            "p95": 59.0,
+            "p99": 60.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_utilization_percent": {
+      "type": "gauge",
+      "description": "Share of the last sample period in which a kernel ran on the GPU, 0-100 (NVML).",
+      "unit": "percent",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 99.37903225806451,
+            "min": 0.0,
+            "max": 100.0,
+            "std": 7.335381264542524,
+            "p1": 95.0,
+            "p5": 100.0,
+            "p10": 100.0,
+            "p25": 100.0,
+            "p50": 100.0,
+            "p75": 100.0,
+            "p90": 100.0,
+            "p95": 100.0,
+            "p99": 100.0
+          }
+        }
+      ]
+    },
+    "ninfer:paced_prefill_deferred_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens those steps left to later steps.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:paced_prefill_steps": {
+      "type": "counter",
+      "description": "Prefill steps cut short by --prefill-stall-budget-ms while another stream generated.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:prefix_cache_hit_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens of completed requests served from a cached prefix.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 4274.0,
+            "rate": 8.6338230862971
+          }
+        }
+      ]
+    },
+    "ninfer:requests": {
+      "type": "counter",
+      "description": "Requests completed with an outcome.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 80.0,
+            "rate": 0.16160642183054938
+          }
+        }
+      ]
+    },
+    "ninfer:requests_admitted": {
+      "type": "gauge",
+      "description": "Requests holding server ingress capacity, in any phase.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.9926075268817204,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.08568990086010256,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "ninfer:requests_failed": {
+      "type": "counter",
+      "description": "Accepted requests that ended in an error.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:requests_rejected": {
+      "type": "counter",
+      "description": "Generation requests rejected during preparation, one per request_rejected log event (overload, invalid or oversized prompt or media). Unparseable and oversized HTTP bodies are not counted; failures after acceptance, including a queue timeout after submission, count in ninfer:requests_failed_total.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:reused_prompt_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens restored from the context cache instead of prefilled.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 4274.0,
+            "rate": 8.6338230862971
+          }
+        }
+      ]
+    },
+    "ninfer:uptime_seconds": {
+      "type": "gauge",
+      "description": "Seconds since the Engine became ready.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 267.62831275078895,
+            "min": 20.012965686,
+            "max": 515.037284427,
+            "std": 143.258994433644,
+            "p1": 24.693547111740003,
+            "p5": 44.53074508205,
+            "p10": 69.3098609435,
+            "p25": 143.684579652,
+            "p50": 267.6331974315,
+            "p75": 391.5752825305,
+            "p90": 465.93018427119995,
+            "p95": 490.7162330522,
+            "p99": 510.54697765939994
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_abandoned_seconds": {
+      "type": "counter",
+      "description": "Time cancelled and expired requests had waited before they left the queue.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_cancelled_requests": {
+      "type": "counter",
+      "description": "Requests the client cancelled while they waited for admission.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_expired_requests": {
+      "type": "counter",
+      "description": "Requests that reached the pending timeout before admission.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "warmup_metrics": {
+    "llamacpp:kv_cache_tokens": {
+      "type": "gauge",
+      "description": "Tokens held in the device KV cache.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 1118.1176470588234,
+            "min": 0.0,
+            "max": 1152.0,
+            "std": 197.5663700841702,
+            "p1": 380.16,
+            "p5": 1152.0,
+            "p10": 1152.0,
+            "p25": 1152.0,
+            "p50": 1152.0,
+            "p75": 1152.0,
+            "p90": 1152.0,
+            "p95": 1152.0,
+            "p99": 1152.0
+          }
+        }
+      ]
+    },
+    "llamacpp:kv_cache_usage_ratio": {
+      "type": "gauge",
+      "description": "Occupied share of the device KV cache; 1 means full.",
+      "unit": "ratio",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.009636286947211317,
+            "min": 0.0,
+            "max": 0.009928295642581356,
+            "std": 0.0017026886555792384,
+            "p1": 0.0032763375620518476,
+            "p5": 0.009928295642581356,
+            "p10": 0.009928295642581356,
+            "p25": 0.009928295642581356,
+            "p50": 0.009928295642581356,
+            "p75": 0.009928295642581356,
+            "p90": 0.009928295642581356,
+            "p95": 0.009928295642581356,
+            "p99": 0.009928295642581356
+          }
+        }
+      ]
+    },
+    "llamacpp:n_busy_slots_per_decode": {
+      "type": "gauge",
+      "description": "Average number of requests per decode round.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 1.0,
+            "min": 1.0,
+            "max": 1.0,
+            "std": 0.0,
+            "p1": 1.0,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "llamacpp:n_decode": {
+      "type": "counter",
+      "description": "Decode rounds executed.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 294.0,
+            "rate": 27.69240678156456
+          }
+        }
+      ]
+    },
+    "llamacpp:predicted_tokens_seconds": {
+      "type": "gauge",
+      "description": "Average generation throughput in tokens/s.",
+      "unit": "tokens/s",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 123.32768516187359,
+            "min": 104.97523895901453,
+            "max": 211.47575862744208,
+            "std": 18.698494444434985,
+            "p1": 105.12885750837745,
+            "p5": 105.83043617419861,
+            "p10": 107.33731278790101,
+            "p25": 118.38947451214094,
+            "p50": 121.45735125952075,
+            "p75": 123.48398842619676,
+            "p90": 126.4541693877186,
+            "p95": 146.2988705626331,
+            "p99": 195.32668537240554
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_seconds": {
+      "type": "counter",
+      "description": "Prefill execution time in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.12076745699999997,
+            "rate": 0.011375311378296279
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens evaluated by prefill; reused prefix tokens are excluded.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 78.0,
+            "rate": 7.346965064496721
+          }
+        }
+      ]
+    },
+    "llamacpp:prompt_tokens_seconds": {
+      "type": "gauge",
+      "description": "Average prefill throughput in tokens/s.",
+      "unit": "tokens/s",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 628.8793130671106,
+            "min": 606.9638751936143,
+            "max": 629.5434172450954,
+            "std": 3.87235951499479,
+            "p1": 614.415124070603,
+            "p5": 629.5434172450954,
+            "p10": 629.5434172450954,
+            "p25": 629.5434172450954,
+            "p50": 629.5434172450954,
+            "p75": 629.5434172450954,
+            "p90": 629.5434172450954,
+            "p95": 629.5434172450954,
+            "p99": 629.5434172450954
+          }
+        }
+      ]
+    },
+    "llamacpp:requests_deferred": {
+      "type": "gauge",
+      "description": "Requests waiting for admission.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        }
+      ]
+    },
+    "llamacpp:requests_processing": {
+      "type": "gauge",
+      "description": "Requests holding an execution lane.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.7352941176470589,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.4478110755198991,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.25,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "llamacpp:tokens_predicted": {
+      "type": "counter",
+      "description": "Tokens committed by decode rounds.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 1023.0,
+            "rate": 96.35827257666853
+          }
+        }
+      ]
+    },
+    "llamacpp:tokens_predicted_seconds": {
+      "type": "counter",
+      "description": "Decode execution time in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 8.418957643000008,
+            "rate": 0.7929972779820348
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_dropped_tokens": {
+      "type": "counter",
+      "description": "Generated tokens that banned-word rewinds of completed requests dropped.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_rewind_seconds": {
+      "type": "counter",
+      "description": "Delay that banned-word rewinds added to completed requests, in seconds.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:bad_words_rewinds": {
+      "type": "counter",
+      "description": "Banned-word rewinds of completed requests.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefill_computed_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens those requests had computed when they were cancelled.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefills": {
+      "type": "counter",
+      "description": "Requests cancelled while their prompt prefilled.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:cancelled_prefills_salvaged": {
+      "type": "counter",
+      "description": "Cancelled prefills the context cache kept, so a retry resumes where they stopped.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_cache_exhausted_requests": {
+      "type": "counter",
+      "description": "Requests failed because the context cache had no placement for them.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_historical_fork_hits": {
+      "type": "counter",
+      "description": "Admissions that forked a historical checkpoint instead of the latest endpoint.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_occupancy": {
+      "type": "gauge",
+      "description": "Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_backend_kv_pages"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_main_kv_pages"
+          },
+          "stats": {
+            "avg": 17.470588235294116,
+            "min": 0.0,
+            "max": 18.0,
+            "std": 3.086974532565159,
+            "p1": 5.94,
+            "p5": 18.0,
+            "p10": 18.0,
+            "p25": 18.0,
+            "p50": 18.0,
+            "p75": 18.0,
+            "p90": 18.0,
+            "p95": 18.0,
+            "p99": 18.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "device_state_slots"
+          },
+          "stats": {
+            "avg": 0.9705882352941176,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.17149858514250882,
+            "p1": 0.33,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "host_kv_bytes"
+          },
+          "stats": {
+            "avg": 0.0,
+            "min": 0.0,
+            "max": 0.0,
+            "std": 0.0,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.0,
+            "p75": 0.0,
+            "p90": 0.0,
+            "p95": 0.0,
+            "p99": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "pool": "host_state_slots"
+          },
+          "stats": {
+            "avg": 0.9705882352941176,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.17149858514250882,
+            "p1": 0.33,
+            "p5": 1.0,
+            "p10": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_pressure_events": {
+      "type": "counter",
+      "description": "What pressure planning did to inactive context-cache owners.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "checkpoint_dropped"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "private_owner_degraded"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "private_owner_evicted"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "shared_owner_degraded"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "event": "shared_owner_evicted"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_pressure_searches": {
+      "type": "counter",
+      "description": "Pressure planning searches by how they ended.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "budget_exhausted"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "maximal_fallback"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "result": "started"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_selections": {
+      "type": "counter",
+      "description": "Admissions by the context-cache source they started from; root is a miss.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_endpoint"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_long_anchor"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_response_replay"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "private_turn_closure"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "root"
+          },
+          "stats": {
+            "total": 1.0,
+            "rate": 0.09419185980124001
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "source": "shared_stable_prefix"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_transfer_bytes": {
+      "type": "counter",
+      "description": "Context-cache bytes moved between Device and Host, by object and direction.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "backend_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "main_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "d2h",
+            "object": "state"
+          },
+          "stats": {
+            "total": 246228992.0,
+            "rate": 23192766.693464648
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "backend_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "main_kv"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        },
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "direction": "h2d",
+            "object": "state"
+          },
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:context_transfer_seconds": {
+      "type": "counter",
+      "description": "Time admissions waited for context-cache transfers.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.036533791,
+            "rate": 0.003441185719879804
+          }
+        }
+      ]
+    },
+    "ninfer:draft_accepted_tokens": {
+      "type": "counter",
+      "description": "Speculative draft tokens accepted for completed requests.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 729.0,
+            "rate": 68.66586579510397
+          }
+        }
+      ]
+    },
+    "ninfer:draft_tokens": {
+      "type": "counter",
+      "description": "Speculative draft tokens proposed for completed requests.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 1860.0,
+            "rate": 175.19685923030642
+          }
+        }
+      ]
+    },
+    "ninfer:engine_recoveries": {
+      "type": "counter",
+      "description": "Host-side worker failures the Engine survived instead of latching unavailable.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_clock_mhz": {
+      "type": "gauge",
+      "description": "Memory clock.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 10251.0,
+            "min": 10251.0,
+            "max": 10251.0,
+            "std": 0.0,
+            "p1": 10251.0,
+            "p5": 10251.0,
+            "p10": 10251.0,
+            "p25": 10251.0,
+            "p50": 10251.0,
+            "p75": 10251.0,
+            "p90": 10251.0,
+            "p95": 10251.0,
+            "p99": 10251.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_total_bytes": {
+      "type": "gauge",
+      "description": "Device memory the driver reports.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 12878610432.0,
+            "min": 12878610432.0,
+            "max": 12878610432.0,
+            "std": 0.0,
+            "p1": 12878610432.0,
+            "p5": 12878610432.0,
+            "p10": 12878610432.0,
+            "p25": 12878610432.0,
+            "p50": 12878610432.0,
+            "p75": 12878610432.0,
+            "p90": 12878610432.0,
+            "p95": 12878610432.0,
+            "p99": 12878610432.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_used_bytes": {
+      "type": "gauge",
+      "description": "Device memory in use by all processes.",
+      "unit": "bytes",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 11153637376.0,
+            "min": 11153637376.0,
+            "max": 11153637376.0,
+            "std": 0.0,
+            "p1": 11153637376.0,
+            "p5": 11153637376.0,
+            "p10": 11153637376.0,
+            "p25": 11153637376.0,
+            "p50": 11153637376.0,
+            "p75": 11153637376.0,
+            "p90": 11153637376.0,
+            "p95": 11153637376.0,
+            "p99": 11153637376.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_memory_utilization_percent": {
+      "type": "gauge",
+      "description": "Share of the last sample period in which device memory was read or written, 0-100 (NVML).",
+      "unit": "percent",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 50.970588235294116,
+            "min": 0.0,
+            "max": 76.0,
+            "std": 28.70380113579896,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 31.25,
+            "p50": 66.0,
+            "p75": 68.0,
+            "p90": 68.0,
+            "p95": 75.35,
+            "p99": 76.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_power_limit_watts": {
+      "type": "gauge",
+      "description": "Enforced board power limit.",
+      "unit": "watt",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 145.0,
+            "min": 145.0,
+            "max": 145.0,
+            "std": 0.0,
+            "p1": 145.0,
+            "p5": 145.0,
+            "p10": 145.0,
+            "p25": 145.0,
+            "p50": 145.0,
+            "p75": 145.0,
+            "p90": 145.0,
+            "p95": 145.0,
+            "p99": 145.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_power_watts": {
+      "type": "gauge",
+      "description": "Board power draw.",
+      "unit": "watt",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 119.39661764705883,
+            "min": 26.815,
+            "max": 145.207,
+            "std": 41.739889210852304,
+            "p1": 28.795,
+            "p5": 32.815,
+            "p10": 55.259,
+            "p25": 94.904,
+            "p50": 144.495,
+            "p75": 144.85524999999998,
+            "p90": 145.0326,
+            "p95": 145.1302,
+            "p99": 145.18852
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_sm_clock_mhz": {
+      "type": "gauge",
+      "description": "SM clock.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 2502.794117647059,
+            "min": 2385.0,
+            "max": 2775.0,
+            "std": 145.1550434225971,
+            "p1": 2385.0,
+            "p5": 2394.75,
+            "p10": 2400.0,
+            "p25": 2403.75,
+            "p50": 2422.5,
+            "p75": 2535.0,
+            "p90": 2775.0,
+            "p95": 2775.0,
+            "p99": 2775.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_temperature_celsius": {
+      "type": "gauge",
+      "description": "GPU die temperature.",
+      "unit": "celsius",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 51.55882352941177,
+            "min": 42.0,
+            "max": 55.0,
+            "std": 3.8074184085297755,
+            "p1": 42.66,
+            "p5": 44.0,
+            "p10": 47.0,
+            "p25": 47.75,
+            "p50": 53.0,
+            "p75": 54.0,
+            "p90": 55.0,
+            "p95": 55.0,
+            "p99": 55.0
+          }
+        }
+      ]
+    },
+    "ninfer:gpu_utilization_percent": {
+      "type": "gauge",
+      "description": "Share of the last sample period in which a kernel ran on the GPU, 0-100 (NVML).",
+      "unit": "percent",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "labels": {
+            "device": "0"
+          },
+          "stats": {
+            "avg": 79.17647058823529,
+            "min": 0.0,
+            "max": 100.0,
+            "std": 40.9437682298875,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 100.0,
+            "p50": 100.0,
+            "p75": 100.0,
+            "p90": 100.0,
+            "p95": 100.0,
+            "p99": 100.0
+          }
+        }
+      ]
+    },
+    "ninfer:paced_prefill_deferred_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens those steps left to later steps.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:paced_prefill_steps": {
+      "type": "counter",
+      "description": "Prefill steps cut short by --prefill-stall-budget-ms while another stream generated.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:prefix_cache_hit_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens of completed requests served from a cached prefix.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:requests": {
+      "type": "counter",
+      "description": "Requests completed with an outcome.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 1.0,
+            "rate": 0.09419185980124001
+          }
+        }
+      ]
+    },
+    "ninfer:requests_admitted": {
+      "type": "gauge",
+      "description": "Requests holding server ingress capacity, in any phase.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 0.7352941176470589,
+            "min": 0.0,
+            "max": 1.0,
+            "std": 0.4478110755198991,
+            "p1": 0.0,
+            "p5": 0.0,
+            "p10": 0.0,
+            "p25": 0.25,
+            "p50": 1.0,
+            "p75": 1.0,
+            "p90": 1.0,
+            "p95": 1.0,
+            "p99": 1.0
+          }
+        }
+      ]
+    },
+    "ninfer:requests_failed": {
+      "type": "counter",
+      "description": "Accepted requests that ended in an error.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:requests_rejected": {
+      "type": "counter",
+      "description": "Generation requests rejected during preparation, one per request_rejected log event (overload, invalid or oversized prompt or media). Unparseable and oversized HTTP bodies are not counted; failures after acceptance, including a queue timeout after submission, count in ninfer:requests_failed_total.",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:reused_prompt_tokens": {
+      "type": "counter",
+      "description": "Prompt tokens restored from the context cache instead of prefilled.",
+      "unit": "tokens",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:uptime_seconds": {
+      "type": "gauge",
+      "description": "Seconds since the Engine became ready.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "avg": 14.883024342117649,
+            "min": 9.400534623,
+            "max": 20.007839302,
+            "std": 3.299242448520663,
+            "p1": 9.50771095941,
+            "p5": 9.942300738150001,
+            "p10": 10.4931954741,
+            "p25": 12.1439226765,
+            "p50": 14.897031881,
+            "p75": 17.64711441425,
+            "p90": 19.300773168,
+            "p95": 19.82798284865,
+            "p99": 20.00532305035
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_abandoned_seconds": {
+      "type": "counter",
+      "description": "Time cancelled and expired requests had waited before they left the queue.",
+      "unit": "seconds",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_cancelled_requests": {
+      "type": "counter",
+      "description": "Requests the client cancelled while they waited for admission.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    },
+    "ninfer:waiting_expired_requests": {
+      "type": "counter",
+      "description": "Requests that reached the pending timeout before admission.",
+      "unit": "requests",
+      "series": [
+        {
+          "endpoint_url": "http://127.0.0.1:5802/metrics",
+          "stats": {
+            "total": 0.0,
+            "rate": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "input_config": {
+    "models": {
+      "items": [
+        {
+          "name": "bonsai-27b"
+        }
+      ]
+    },
+    "endpoint": {
+      "urls": [
+        "http://127.0.0.1:5802"
+      ],
+      "type": "chat",
+      "streaming": true,
+      "use_server_token_count": true,
+      "extra": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "max_tokens": 1024
+      }
+    },
+    "datasets": [
+      {
+        "name": "main",
+        "type": "file",
+        "path": "$HOME/eval/SPEED-Bench/prepared/qualitative_s60.jsonl",
+        "format": "speed_bench_qualitative"
+      }
+    ],
+    "phases": [
+      {
+        "name": "warmup",
+        "kind": "warmup",
+        "type": "concurrency",
+        "exclude_from_results": true,
+        "requests": 1,
+        "concurrency": 1
+      },
+      {
+        "name": "profiling",
+        "kind": "profiling",
+        "type": "concurrency",
+        "sessions": "all",
+        "concurrency": 1
+      }
+    ],
+    "artifacts": {
+      "dir": "$HOME/eval/5l_lsq_2026-12-04/gdn32_q4mid_speedbench",
+      "auto_plot": false,
+      "plot_required": false
+    },
+    "tokenizer": {
+      "name": "$HOME/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B/snapshots/37561816e66b5b9153b1b64c10968c18c1e6f4a0"
+    },
+    "gpu_telemetry": {
+      "enabled": true
+    },
+    "server_metrics": {
+      "enabled": true,
+      "urls": [],
+      "formats": [
+        "json",
+        "csv"
+      ]
+    },
+    "network_latency": {
+      "enabled": false
+    },
+    "otel": {},
+    "mlflow": {},
+    "wandb": {},
+    "runtime": {
+      "ui": "simple"
+    }
+  }
+}

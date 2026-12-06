@@ -1,0 +1,79 @@
+# AIPerf Server Metrics Export (CSV)
+# aiperf_version: 0.14.0
+# schema_version: 1.0
+# benchmark_id: 6c4418c29a83
+# Note: Same benchmark_id and version appear in JSON and Parquet exports
+#
+Endpoint,Type,Metric,Unit,avg,min,max,std,p1,p5,p10,p25,p50,p75,p90,p95,p99,device,pool,Description
+127.0.0.1:5802,gauge,llamacpp:kv_cache_tokens,tokens,2000.7312,384.0000,3456.0000,677.5590,1152.0000,1152.0000,1152.0000,1280.0000,2176.0000,2560.0000,2816.0000,3264.0000,3392.0000,,,Tokens held in the device KV cache.
+127.0.0.1:5802,gauge,llamacpp:kv_cache_usage_ratio,ratio,0.0172,0.0033,0.0298,0.0058,0.0099,0.0099,0.0099,0.0110,0.0188,0.0221,0.0243,0.0281,0.0292,,,Occupied share of the device KV cache; 1 means full.
+127.0.0.1:5802,gauge,llamacpp:n_busy_slots_per_decode,,1.0000,1.0000,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,Average number of requests per decode round.
+127.0.0.1:5802,gauge,llamacpp:predicted_tokens_seconds,tokens/s,114.2516,103.8073,124.8749,4.2903,104.3496,106.2097,108.3118,112.1911,114.0570,117.0335,120.4326,121.1248,123.6245,,,Average generation throughput in tokens/s.
+127.0.0.1:5802,gauge,llamacpp:prompt_tokens_seconds,tokens/s,936.4138,629.5434,997.3865,51.5453,773.1716,852.3411,862.9105,899.5748,962.1606,971.3299,977.3450,988.1153,994.6378,,,Average prefill throughput in tokens/s.
+127.0.0.1:5802,gauge,llamacpp:requests_deferred,,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,,Requests waiting for admission.
+127.0.0.1:5802,gauge,llamacpp:requests_processing,,0.9886,0.0000,1.0000,0.1063,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,Requests holding an execution lane.
+127.0.0.1:5802,gauge,ninfer:requests_admitted,,0.9926,0.0000,1.0000,0.0857,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,"Requests holding server ingress capacity, in any phase."
+127.0.0.1:5802,gauge,ninfer:uptime_seconds,seconds,267.6283,20.0130,515.0373,143.2590,24.6935,44.5307,69.3099,143.6846,267.6332,391.5753,465.9302,490.7162,510.5470,,,Seconds since the Engine became ready.
+127.0.0.1:5802,gauge,ninfer:context_occupancy,,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,device_backend_kv_pages,"Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host."
+127.0.0.1:5802,gauge,ninfer:context_occupancy,,31.2614,6.0000,54.0000,10.5869,18.0000,18.0000,18.0000,20.0000,34.0000,40.0000,44.0000,51.0000,53.0000,,device_main_kv_pages,"Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host."
+127.0.0.1:5802,gauge,ninfer:context_occupancy,,1.0000,1.0000,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,device_state_slots,"Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host."
+127.0.0.1:5802,gauge,ninfer:context_occupancy,,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,0.0000,,host_kv_bytes,"Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host."
+127.0.0.1:5802,gauge,ninfer:context_occupancy,,1.5625,0.0000,2.0000,0.4989,1.0000,1.0000,1.0000,1.0000,2.0000,2.0000,2.0000,2.0000,2.0000,,host_state_slots,"Context-cache occupancy by pool: state slots and KV pages on the Device, state slots and KV bytes on the Host."
+127.0.0.1:5802,gauge,ninfer:gpu_memory_clock_mhz,,10251.0000,10251.0000,10251.0000,0.0000,10251.0000,10251.0000,10251.0000,10251.0000,10251.0000,10251.0000,10251.0000,10251.0000,10251.0000,0,,Memory clock.
+127.0.0.1:5802,gauge,ninfer:gpu_memory_total_bytes,bytes,12878610432.0000,12878610432.0000,12878610432.0000,0.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,12878610432.0000,0,,Device memory the driver reports.
+127.0.0.1:5802,gauge,ninfer:gpu_memory_used_bytes,bytes,11154849439.6559,11153637376.0000,11155734528.0000,1036100.7941,11153637376.0000,11153637376.0000,11153637376.0000,11153637376.0000,11155734528.0000,11155734528.0000,11155734528.0000,11155734528.0000,11155734528.0000,0,,Device memory in use by all processes.
+127.0.0.1:5802,gauge,ninfer:gpu_memory_utilization_percent,percent,67.5585,0.0000,77.0000,10.6593,13.0000,64.3500,66.0000,66.0000,67.0000,75.0000,75.0000,76.0000,76.0000,0,,"Share of the last sample period in which device memory was read or written, 0-100 (NVML)."
+127.0.0.1:5802,gauge,ninfer:gpu_power_limit_watts,watt,145.0000,145.0000,145.0000,0.0000,145.0000,145.0000,145.0000,145.0000,145.0000,145.0000,145.0000,145.0000,145.0000,0,,Enforced board power limit.
+127.0.0.1:5802,gauge,ninfer:gpu_power_watts,watt,143.9167,34.1140,147.7940,7.6122,139.0114,142.0328,143.2075,144.5190,144.7620,145.0143,145.2049,145.3133,146.2250,0,,Board power draw.
+127.0.0.1:5802,gauge,ninfer:gpu_sm_clock_mhz,,2411.0181,2340.0000,2775.0000,45.0187,2355.0000,2370.0000,2370.0000,2385.0000,2400.0000,2430.0000,2445.0000,2445.0000,2610.0000,0,,SM clock.
+127.0.0.1:5802,gauge,ninfer:gpu_temperature_celsius,celsius,57.4160,46.0000,63.0000,1.0672,54.0000,57.0000,57.0000,57.0000,57.0000,58.0000,58.0000,59.0000,60.0000,0,,GPU die temperature.
+127.0.0.1:5802,gauge,ninfer:gpu_utilization_percent,percent,99.3790,0.0000,100.0000,7.3354,95.0000,100.0000,100.0000,100.0000,100.0000,100.0000,100.0000,100.0000,100.0000,0,,"Share of the last sample period in which a kernel ran on the GPU, 0-100 (NVML)."
+
+Endpoint,Type,Metric,Unit,total,rate,rate_avg,rate_min,rate_max,rate_std,direction,object,event,result,source,Description
+127.0.0.1:5802,counter,llamacpp:n_decode,,16833.0000,34.0040,,,,,,,,,,Decode rounds executed.
+127.0.0.1:5802,counter,llamacpp:prompt_seconds,seconds,17.2357,0.0348,,,,,,,,,,Prefill execution time in seconds.
+127.0.0.1:5802,counter,llamacpp:prompt_tokens,tokens,17064.0000,34.4706,,,,,,,,,,Prompt tokens evaluated by prefill; reused prefix tokens are excluded.
+127.0.0.1:5802,counter,llamacpp:tokens_predicted,,52954.0000,106.9713,,,,,,,,,,Tokens committed by decode rounds.
+127.0.0.1:5802,counter,llamacpp:tokens_predicted_seconds,seconds,471.9414,0.9534,,,,,,,,,,Decode execution time in seconds.
+127.0.0.1:5802,counter,ninfer:bad_words_dropped_tokens,tokens,0.0000,0.0000,,,,,,,,,,Generated tokens that banned-word rewinds of completed requests dropped.
+127.0.0.1:5802,counter,ninfer:bad_words_rewind_seconds,seconds,0.0000,0.0000,,,,,,,,,,"Delay that banned-word rewinds added to completed requests, in seconds."
+127.0.0.1:5802,counter,ninfer:bad_words_rewinds,,0.0000,0.0000,,,,,,,,,,Banned-word rewinds of completed requests.
+127.0.0.1:5802,counter,ninfer:cancelled_prefill_computed_tokens,tokens,0.0000,0.0000,,,,,,,,,,Prompt tokens those requests had computed when they were cancelled.
+127.0.0.1:5802,counter,ninfer:cancelled_prefills,,0.0000,0.0000,,,,,,,,,,Requests cancelled while their prompt prefilled.
+127.0.0.1:5802,counter,ninfer:cancelled_prefills_salvaged,,0.0000,0.0000,,,,,,,,,,"Cancelled prefills the context cache kept, so a retry resumes where they stopped."
+127.0.0.1:5802,counter,ninfer:context_cache_exhausted_requests,requests,0.0000,0.0000,,,,,,,,,,Requests failed because the context cache had no placement for them.
+127.0.0.1:5802,counter,ninfer:context_historical_fork_hits,,0.0000,0.0000,,,,,,,,,,Admissions that forked a historical checkpoint instead of the latest endpoint.
+127.0.0.1:5802,counter,ninfer:context_transfer_seconds,seconds,3.4016,0.0069,,,,,,,,,,Time admissions waited for context-cache transfers.
+127.0.0.1:5802,counter,ninfer:draft_accepted_tokens,tokens,36167.0000,73.0602,,,,,,,,,,Speculative draft tokens accepted for completed requests.
+127.0.0.1:5802,counter,ninfer:draft_tokens,tokens,92137.0000,186.1241,,,,,,,,,,Speculative draft tokens proposed for completed requests.
+127.0.0.1:5802,counter,ninfer:engine_recoveries,,0.0000,0.0000,,,,,,,,,,Host-side worker failures the Engine survived instead of latching unavailable.
+127.0.0.1:5802,counter,ninfer:paced_prefill_deferred_tokens,tokens,0.0000,0.0000,,,,,,,,,,Prompt tokens those steps left to later steps.
+127.0.0.1:5802,counter,ninfer:paced_prefill_steps,,0.0000,0.0000,,,,,,,,,,Prefill steps cut short by --prefill-stall-budget-ms while another stream generated.
+127.0.0.1:5802,counter,ninfer:prefix_cache_hit_tokens,tokens,4274.0000,8.6338,,,,,,,,,,Prompt tokens of completed requests served from a cached prefix.
+127.0.0.1:5802,counter,ninfer:requests,,80.0000,0.1616,,,,,,,,,,Requests completed with an outcome.
+127.0.0.1:5802,counter,ninfer:requests_failed,,0.0000,0.0000,,,,,,,,,,Accepted requests that ended in an error.
+127.0.0.1:5802,counter,ninfer:requests_rejected,,0.0000,0.0000,,,,,,,,,,"Generation requests rejected during preparation, one per request_rejected log event (overload, invalid or oversized prompt or media). Unparseable and oversized HTTP bodies are not counted; failures after acceptance, including a queue timeout after submission, count in ninfer:requests_failed_total."
+127.0.0.1:5802,counter,ninfer:reused_prompt_tokens,tokens,4274.0000,8.6338,,,,,,,,,,Prompt tokens restored from the context cache instead of prefilled.
+127.0.0.1:5802,counter,ninfer:waiting_abandoned_seconds,seconds,0.0000,0.0000,,,,,,,,,,Time cancelled and expired requests had waited before they left the queue.
+127.0.0.1:5802,counter,ninfer:waiting_cancelled_requests,requests,0.0000,0.0000,,,,,,,,,,Requests the client cancelled while they waited for admission.
+127.0.0.1:5802,counter,ninfer:waiting_expired_requests,requests,0.0000,0.0000,,,,,,,,,,Requests that reached the pending timeout before admission.
+127.0.0.1:5802,counter,ninfer:context_selections,,0.0000,0.0000,,,,,,,,,private_endpoint,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_selections,,0.0000,0.0000,,,,,,,,,private_long_anchor,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_selections,,0.0000,0.0000,,,,,,,,,private_response_replay,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_selections,,9.0000,0.0182,,,,,,,,,private_turn_closure,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_selections,,71.0000,0.1434,,,,,,,,,root,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_selections,,0.0000,0.0000,,,,,,,,,shared_stable_prefix,Admissions by the context-cache source they started from; root is a miss.
+127.0.0.1:5802,counter,ninfer:context_pressure_searches,,0.0000,0.0000,,,,,,,,budget_exhausted,,Pressure planning searches by how they ended.
+127.0.0.1:5802,counter,ninfer:context_pressure_searches,,0.0000,0.0000,,,,,,,,maximal_fallback,,Pressure planning searches by how they ended.
+127.0.0.1:5802,counter,ninfer:context_pressure_searches,,80.0000,0.1616,,,,,,,,started,,Pressure planning searches by how they ended.
+127.0.0.1:5802,counter,ninfer:context_pressure_events,,110.0000,0.2222,,,,,,,checkpoint_dropped,,,What pressure planning did to inactive context-cache owners.
+127.0.0.1:5802,counter,ninfer:context_pressure_events,,36.0000,0.0727,,,,,,,private_owner_degraded,,,What pressure planning did to inactive context-cache owners.
+127.0.0.1:5802,counter,ninfer:context_pressure_events,,71.0000,0.1434,,,,,,,private_owner_evicted,,,What pressure planning did to inactive context-cache owners.
+127.0.0.1:5802,counter,ninfer:context_pressure_events,,0.0000,0.0000,,,,,,,shared_owner_degraded,,,What pressure planning did to inactive context-cache owners.
+127.0.0.1:5802,counter,ninfer:context_pressure_events,,0.0000,0.0000,,,,,,,shared_owner_evicted,,,What pressure planning did to inactive context-cache owners.
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,0.0000,0.0000,,,,,d2h,backend_kv,,,,"Context-cache bytes moved between Device and Host, by object and direction."
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,0.0000,0.0000,,,,,d2h,main_kv,,,,"Context-cache bytes moved between Device and Host, by object and direction."
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,20683235328.0000,41781795.6655,,,,,d2h,state,,,,"Context-cache bytes moved between Device and Host, by object and direction."
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,0.0000,0.0000,,,,,h2d,backend_kv,,,,"Context-cache bytes moved between Device and Host, by object and direction."
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,0.0000,0.0000,,,,,h2d,main_kv,,,,"Context-cache bytes moved between Device and Host, by object and direction."
+127.0.0.1:5802,counter,ninfer:context_transfer_bytes,bytes,2216060928.0000,4476620.9642,,,,,h2d,state,,,,"Context-cache bytes moved between Device and Host, by object and direction."

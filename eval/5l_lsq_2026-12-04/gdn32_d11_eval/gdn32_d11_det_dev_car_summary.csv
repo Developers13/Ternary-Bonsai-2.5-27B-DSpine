@@ -1,0 +1,4 @@
+domain,n,errors,acceptance,tokens_per_round,decode_tps,prefill_tps,prompt_tokens_avg,completion_tokens_avg,wall_s_avg
+agent,40,0,0.7432,10.526,268.11,1677.6,1631.0,108.0,1.4
+code,35,0,0.3835,3.614,123.36,863.5,226.0,1017.0,8.55
+reasoning,35,0,0.3981,3.566,124.18,977.8,335.0,903.0,7.69

@@ -1,0 +1,127 @@
+{
+  "general5": [
+    {
+      "id": "prose",
+      "completion_tokens": 883,
+      "drafted": 1597,
+      "accepted": 460,
+      "rounds": 423,
+      "decode_tps": 78.92,
+      "acc": 0.288,
+      "tau": 2.087,
+      "ms_per_rnd": 26.42
+    },
+    {
+      "id": "code",
+      "completion_tokens": 1024,
+      "drafted": 1402,
+      "accepted": 818,
+      "rounds": 206,
+      "decode_tps": 170.27,
+      "acc": 0.5835,
+      "tau": 4.971,
+      "ms_per_rnd": 29.17
+    },
+    {
+      "id": "reason",
+      "completion_tokens": 1024,
+      "drafted": 1581,
+      "accepted": 794,
+      "rounds": 230,
+      "decode_tps": 152.14,
+      "acc": 0.5022,
+      "tau": 4.452,
+      "ms_per_rnd": 29.24
+    },
+    {
+      "id": "ru",
+      "completion_tokens": 741,
+      "drafted": 1366,
+      "accepted": 419,
+      "rounds": 322,
+      "decode_tps": 85.74,
+      "acc": 0.3067,
+      "tau": 2.301,
+      "ms_per_rnd": 26.8
+    },
+    {
+      "id": "list",
+      "completion_tokens": 595,
+      "drafted": 956,
+      "accepted": 286,
+      "rounds": 309,
+      "decode_tps": 74.94,
+      "acc": 0.2992,
+      "tau": 1.926,
+      "ms_per_rnd": 25.65
+    }
+  ],
+  "unseen_swe6": [
+    {
+      "id": "unseen_claudecode_0",
+      "completion_tokens": 89,
+      "drafted": 91,
+      "accepted": 78,
+      "rounds": 11,
+      "decode_tps": 227.51,
+      "acc": 0.8571,
+      "tau": 8.091,
+      "ms_per_rnd": 35.16
+    },
+    {
+      "id": "unseen_claudecode_1",
+      "completion_tokens": 87,
+      "drafted": 98,
+      "accepted": 75,
+      "rounds": 12,
+      "decode_tps": 207.49,
+      "acc": 0.7653,
+      "tau": 7.25,
+      "ms_per_rnd": 34.54
+    },
+    {
+      "id": "unseen_openhands_0",
+      "completion_tokens": 92,
+      "drafted": 91,
+      "accepted": 81,
+      "rounds": 11,
+      "decode_tps": 230.88,
+      "acc": 0.8901,
+      "tau": 8.364,
+      "ms_per_rnd": 35.83
+    },
+    {
+      "id": "unseen_openhands_1",
+      "completion_tokens": 92,
+      "drafted": 84,
+      "accepted": 79,
+      "rounds": 13,
+      "decode_tps": 250.96,
+      "acc": 0.9405,
+      "tau": 7.077,
+      "ms_per_rnd": 27.89
+    },
+    {
+      "id": "unseen_ms_scale_res0_0",
+      "completion_tokens": 86,
+      "drafted": 91,
+      "accepted": 75,
+      "rounds": 11,
+      "decode_tps": 220.7,
+      "acc": 0.8242,
+      "tau": 7.818,
+      "ms_per_rnd": 35.01
+    },
+    {
+      "id": "unseen_ms_scale_res0_1",
+      "completion_tokens": 133,
+      "drafted": 133,
+      "accepted": 119,
+      "rounds": 14,
+      "decode_tps": 236.13,
+      "acc": 0.8947,
+      "tau": 9.5,
+      "ms_per_rnd": 39.93
+    }
+  ]
+}
